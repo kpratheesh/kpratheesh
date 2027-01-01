@@ -16,8 +16,4 @@ Building practical solutions across Embedded Systems, Software Development, and 
   <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,mysql,linux,vscode,arduino" />
 </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kpratheesh&show_icons=true&locale=en&layout=compact" alt="kpratheesh" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kpratheesh&show_icons=true&locale=en" alt="kpratheesh" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kpratheesh&" alt="kpratheesh" /></p>
