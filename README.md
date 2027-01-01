@@ -13,7 +13,7 @@ Building practical solutions across Embedded Systems, Software Development, and 
 
 ## 𝐒𝐤𝐢𝐥𝐥𝐬 𝐚𝐧𝐝 𝐓𝐞𝐜𝐡𝐧𝐨𝐥𝐨𝐠𝐢𝐞𝐬 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,mysql,linux,vscode,arduino" />
+  <img src="https://skillicons.dev/icons?i=python,c,java,html,css,js,mysql,postgresql,linux,vscode,arduino" />
 </p>
 
 
